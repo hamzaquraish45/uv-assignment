@@ -1,0 +1,18 @@
+[project]
+name = "packaged-app"
+version = "0.1.0"
+description = "A packaged UV application that prints name and PIAIC ID"
+requires-python = ">=3.8"
+authors = [
+    {name = "Sahabazada Hamza Quraish", email = "example@example.com"},
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+packaged-app = "my_packaged_app.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/my_packaged_app"]
